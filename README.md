@@ -108,9 +108,12 @@ I work on the gap between experimental models and resilient, high-throughput pro
   <img src="./assets/top-langs.svg" height="170" alt="Most used languages" />
 </p>
 
+<!-- TROPHIES: re-enable once assets/trophies.svg is generated (needs STATS_TOKEN secret)
 <p align="center">
   <img src="./assets/trophies.svg" width="100%" alt="GitHub trophy ranks for commits, pull requests, issues, stars, followers and repositories" />
 </p>
+
+-->
 
 <p align="center">
   <img src="./profile-summary-card-output/nord_dark/2-most-commit-language.svg" height="170" alt="Most committed languages" />

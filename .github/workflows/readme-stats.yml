@@ -35,6 +35,7 @@ jobs:
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Generate trophy ranks
+        continue-on-error: true # needs a personal access token in STATS_TOKEN
         uses: soulteary/github-profile-trophy-action@v1
         with:
           options: username=${{ github.repository_owner }}&theme=nord&no-frame=true&no-bg=true&column=-1&margin-w=12&margin-h=12
