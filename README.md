@@ -109,6 +109,10 @@ I work on the gap between experimental models and resilient, high-throughput pro
 </p>
 
 <p align="center">
+  <img src="./assets/trophies.svg" width="100%" alt="GitHub trophy ranks for commits, pull requests, issues, stars, followers and repositories" />
+</p>
+
+<p align="center">
   <img src="./profile-summary-card-output/nord_dark/2-most-commit-language.svg" height="170" alt="Most committed languages" />
   &nbsp;
   <img src="./profile-summary-card-output/nord_dark/4-productive-time.svg" height="170" alt="Commit activity by time of day (EAT)" />

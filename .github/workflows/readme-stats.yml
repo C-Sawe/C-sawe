@@ -34,6 +34,13 @@ jobs:
           path: assets/top-langs.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
+      - name: Generate trophy ranks
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: username=${{ github.repository_owner }}&theme=nord&no-frame=true&no-bg=true&column=-1&margin-w=12&margin-h=12
+          path: assets/trophies.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
